@@ -1,4 +1,3 @@
-# Installation
 You can install Bindicate via NuGet Package Manager or the .NET CLI.
 
 ### Via NuGet Package Manager
