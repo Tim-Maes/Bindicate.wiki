@@ -1,5 +1,3 @@
-# Basic Usage
-
 After installing Bindicate, you can start using it to automatically register your services.
 
 ## Registering services
