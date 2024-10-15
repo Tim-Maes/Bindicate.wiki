@@ -1,4 +1,3 @@
-# Getting Started with Bindicate
 This guide will help you get started with Bindicate, from installation to your first service registration.
 
 ### Prerequisites
